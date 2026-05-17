@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0.0",
+  "bundle_id": "example-invalid-001",
+  "tenant_id": "example-tenant-001",
+  "transcript_version": 1,
+  "hash_profile": {
+    "algorithm": "sha3-256",
+    "domain_separator": "HATS_NODE:"
+  },
+  "nodes": [
+    {
+      "node_id": "route-001",
+      "node_type": "route",
+      "timestamp_ms": 1716000000000,
+      "parent_refs": [],
+      "tenant_id": "example-tenant-001",
+      "transcript_version": 1,
+      "payload": {
+        "route_target": "policy-evaluation",
+        "route_reason": "Initial routing decision for governance demonstration",
+        "input_hash": "a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2"
+      },
+      "canonical_hash": "bab05822bf6926180fc2cc840dc832cadff1608f09bdc903fadab7317caf7012",
+      "signatures": [
+        {
+          "algorithm": "ML-DSA-65",
+          "public_key_id": "example-key-001",
+          "value": "a0b1c2d3e4f5a0b1c2d3e4f5a0b1c2d3e4f5a0b1c2d3e4f5a0b1c2d3e4f5a0b1"
+        }
+      ]
+    },
+    {
+      "node_id": "policy-001",
+      "node_type": "policy",
+      "timestamp_ms": 1716000001000,
+      "parent_refs": [
+        "route-001"
+      ],
+      "tenant_id": "example-tenant-001",
+      "transcript_version": 1,
+      "payload": {
+        "policy_id": "governance-demo-policy",
+        "policy_version": "1.0.0",
+        "policy_hash": "b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3",
+        "satisfied": true,
+        "evaluation_dimensions": ["safety", "compliance", "performance"]
+      },
+      "canonical_hash": "d997e476411b8f50fe88ff102bd1b6c6adcdceef55ffc3cf3fb0ca5678e51a8f",
+      "signatures": [
+        {
+          "algorithm": "ML-DSA-65",
+          "public_key_id": "example-key-001",
+          "value": "b1c2d3e4f5a0b1c2d3e4f5a0b1c2d3e4f5a0b1c2d3e4f5a0b1c2d3e4f5a0b1c2"
+        }
+      ]
+    },
+    {
+      "node_id": "result-001",
+      "node_type": "result",
+      "timestamp_ms": 1716000002000,
+      "parent_refs": [
+        "policy-001"
+      ],
+      "tenant_id": "example-tenant-001",
+      "transcript_version": 1,
+      "payload": {
+        "computation_type": "governance_verification",
+        "input_hash": "c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4",
+        "output_hash": "d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5",
+        "engine_id": "hats-verifier",
+        "engine_version": "0.1.0"
+      },
+      "canonical_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "signatures": [
+        {
+          "algorithm": "ML-DSA-65",
+          "public_key_id": "example-key-001",
+          "value": "c2d3e4f5a0b1c2d3e4f5a0b1c2d3e4f5a0b1c2d3e4f5a0b1c2d3e4f5a0b1c2d3"
+        }
+      ]
+    }
+  ]
+}

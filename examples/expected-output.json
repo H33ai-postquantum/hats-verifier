@@ -1,0 +1,16 @@
+{
+  "valid": true,
+  "checks_passed": 20,
+  "checks_failed": 0,
+  "checks_warned": 0,
+  "failures": [],
+  "warnings": [],
+  "verification_timestamp_ms": 1716000000000,
+  "verifier_id": "hats-verifier",
+  "verifier_version": "0.1.0",
+  "conformance_level": "level-1",
+  "graph_root_hash": "bab05822bf6926180fc2cc840dc832cadff1608f09bdc903fadab7317caf7012",
+  "merkle_root": "057b8fc0de73d3e6dbccdc82ab05411815c35251f0dc2f5386ab04de6d5224f5",
+  "node_count": 3,
+  "duration_us": 42
+}
